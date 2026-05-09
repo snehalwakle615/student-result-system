@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Student Result Dashboard</h1>
+        <button onclick="toggleTheme()" id="themeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <div class="container">
+
+        <!-- FORM -->
+        <div class="card">
+            <h2>Add Student</h2>
+
+            <div class="form-grid">
+                <input type="text" id="name" placeholder="Student Name">
+                <input type="number" id="marks1" placeholder="Subject 1">
+                <input type="number" id="marks2" placeholder="Subject 2">
+                <input type="number" id="marks3" placeholder="Subject 3">
+            </div>
+
+            <button class="primary-btn" onclick="addStudent()">Add Result</button>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="card">
+            <input type="text" id="search" placeholder="🔍 Search Student..." onkeyup="searchStudent()">
+        </div>
+
+        <!-- TABLE -->
+        <div class="card table-card">
+            <h2>Results</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Sub1</th>
+                            <th>Sub2</th>
+                            <th>Sub3</th>
+                            <th>Total</th>
+                            <th>%</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultTable"></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
